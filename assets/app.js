@@ -14,7 +14,7 @@
     "hero.lede": "ADBMate is a native app built with Tauri 2 and Rust. It finds your device and puts status, files, mirroring, apps and a terminal in one window — every value read from real adb commands.",
     "hero.download": "Download .dmg",
     "hero.secondary": "See what it does",
-    "hero.req": "Apple silicon (M-series) · macOS 11 or later · version 0.2.0",
+    "hero.req": "Apple silicon (M-series) · macOS 11 or later",
 
     "features.label": "Features",
     "features.title": "Six things, one window",
@@ -58,7 +58,7 @@
     "st4.title": "Connect a device",
     "st4.desc": "Turn on Developer options → USB debugging and plug in. The bundled adb works out of the box; you can point it at your system adb instead.",
     "install.copy": "Copy",
-    "install.note": "No build available yet? Watch the <a href=\"https://github.com/qiubyte/ADBMate/releases\" rel=\"noopener\">Releases</a> page for progress.",
+    "install.note": "No build available yet? Watch the <a href=\"https://github.com/qiubyte/adbmate/releases\" rel=\"noopener\">Releases</a> page for progress.",
 
     "faq.label": "FAQ",
     "faq.title": "Questions you might ask first",
