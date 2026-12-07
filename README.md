@@ -1,14 +1,14 @@
-# ADBMate
+# adbmate
 
 **把 Android 设备管理，搬进 macOS。**
 
-ADBMate 是一个用 Tauri 2 + Rust 构建的原生 Android 设备管理器。自动发现设备，把状态、文件、镜像、应用和终端收进同一个窗口——不用在 Finder、终端和一叠脚本之间来回切换。所有数据都来自真实的 adb 命令。
+adbmate 是一个用 Tauri 2 + Rust 构建的原生 Android 设备管理器。自动发现设备，把状态、文件、镜像、应用和终端收进同一个窗口——不用在 Finder、终端和一叠脚本之间来回切换。所有数据都来自真实的 adb 命令。
 
 适用于 **Apple silicon（M 系列）· macOS 11 及以上**，当前版本 `0.2.0`。
 
-[官网](https://qiubyte.github.io/ADBMate/) · [下载 .dmg](https://github.com/qiubyte/ADBMate/releases/latest) · [问题反馈](https://github.com/qiubyte/ADBMate/issues)
+[官网](https://qiubyte.github.io/adbmate/) · [下载 .dmg](https://github.com/qiubyte/adbmate/releases/latest) · [问题反馈](https://github.com/qiubyte/adbmate/issues)
 
-![ADBMate 首页](assets/home.png)
+![adbmate 首页](assets/home.png)
 
 ## 功能
 
@@ -31,13 +31,13 @@ ADBMate 是一个用 Tauri 2 + Rust 构建的原生 Android 设备管理器。�
 
 ## 安装
 
-1. **下载 .dmg** — 从 [Releases](https://github.com/qiubyte/ADBMate/releases/latest) 取最新版本，目前只提供 Apple silicon 构建。
-2. **拖进「应用程序」** — 打开 dmg，把 ADBMate 拖到 Applications 文件夹，然后推出磁盘映像。
+1. **下载 .dmg** — 从 [Releases](https://github.com/qiubyte/adbmate/releases/latest) 取最新版本，目前只提供 Apple silicon 构建。
+2. **拖进「应用程序」** — 打开 dmg，把 adbmate 拖到 Applications 文件夹，然后推出磁盘映像。
 3. **首次打开** — 若提示「无法验证开发者」，在图标上右键 → 打开即可；也可以执行下面这行命令解除隔离。
 4. **连上设备** — 手机打开「开发者选项 → USB 调试」后插线。内置 adb 直接可用，也能在设置里换成系统 adb。
 
 ```bash
-xattr -dr com.apple.quarantine /Applications/ADBMate.app
+xattr -dr com.apple.quarantine /Applications/adbmate.app
 ```
 
 ## 常见问题
@@ -56,4 +56,8 @@ xattr -dr com.apple.quarantine /Applications/ADBMate.app
 
 **支持无线调试吗？**
 支持。设备通过 Wi-Fi ADB 连上后会与 USB 设备一起出现在列表里，也可以一键断开连接。
+
+
+
+
 
